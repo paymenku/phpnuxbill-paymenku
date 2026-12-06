@@ -19,10 +19,14 @@ API documentation: https://docs.paymenku.com
 
 **Plugin Manager:** Admin → Plugin Manager → Payment Gateway → Paymenku → Install.
 
+**From the GitHub URL:** Admin → Plugin Manager → install from URL → `https://github.com/paymenku/phpnuxbill-paymenku`.
+
 **Manual:**
 
 1. Copy `paymenku.php` to `system/paymentgateway/`.
 2. Copy the contents of `ui/` to `system/paymentgateway/ui/`.
+
+The repo ships the gateway twice, at the root and under `paymentgateway/`. The Plugin Manager list install copies the repo root, while the install-from-URL option only copies a `paymentgateway/` folder. Keep both copies identical.
 
 ## Setup
 
